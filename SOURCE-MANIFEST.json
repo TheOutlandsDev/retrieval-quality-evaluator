@@ -1,0 +1,143 @@
+{
+  "project": "Synthetic Retrieval Quality Evaluator",
+  "edition": "offline-apache-release-candidate",
+  "self_excluded": true,
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 37,
+      "sha256": "48d9520aa98b6384f51b89da01a34c65d8ef3eef419c8ae06c662850a6b08f86"
+    },
+    {
+      "path": "ARCHIVE-SCOPE.md",
+      "bytes": 1182,
+      "sha256": "6e39ffb11a065433ef677478c517ae162a83a5f2426eba3658737ab699e68a18"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 740,
+      "sha256": "4f7fb2e052f95121a23948798eb30c86b152bc31a3c056a77e5fb07a37209780"
+    },
+    {
+      "path": "LICENSING.txt",
+      "bytes": 740,
+      "sha256": "4f7fb2e052f95121a23948798eb30c86b152bc31a3c056a77e5fb07a37209780"
+    },
+    {
+      "path": "METHODS.md",
+      "bytes": 1806,
+      "sha256": "6c6b78f045cf4edb43f331a831485bc6b4de3a3308bf17f20a63b851d2f7faf1"
+    },
+    {
+      "path": "METHODS.txt",
+      "bytes": 1806,
+      "sha256": "6c6b78f045cf4edb43f331a831485bc6b4de3a3308bf17f20a63b851d2f7faf1"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 390,
+      "sha256": "cfb2f170dd8c1cff029cb4e2303b41e1904657c626cb85189c205445fb8648a5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1501,
+      "sha256": "e35cb358819f081e981f620e79887e1a0c442d1eea92524adbf39f421bda4c6f"
+    },
+    {
+      "path": "build_fixtures.py",
+      "bytes": 7864,
+      "sha256": "b3acb796100a9ad4dd5c776bda59dc03b39af289691c130f4bdbdfb2691bbb3b"
+    },
+    {
+      "path": "candidate-freeze.json",
+      "bytes": 1013,
+      "sha256": "35920e0b4424e8f1ebc54cf37231401d002d11c543b437c30e518f49291f9117"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "bytes": 5218,
+      "sha256": "7b0fc19e982d5f4a756e816262f078a43d28f98bd613262d06b113a209f60181"
+    },
+    {
+      "path": "docs/fixture-replay-result.json",
+      "bytes": 807,
+      "sha256": "76af189a297f6e0288f7a858a9359c79314e63b0eb6eefeb76d8f866ff918540"
+    },
+    {
+      "path": "examples.py",
+      "bytes": 2710,
+      "sha256": "ae295831f2100f9d0a7008e29b14d6ba15d530507220873a42563e4e283c0d21"
+    },
+    {
+      "path": "fixtures/corpus.json",
+      "bytes": 7568,
+      "sha256": "c446686ae71ff2a35547b483d1ef85c7d0a362b479ad16c7f7a23019195d2e89"
+    },
+    {
+      "path": "fixtures/gold.development.json",
+      "bytes": 5168,
+      "sha256": "69d6e011ae9250b0d4369c854c2a7cfdebfe1d0f52e74f1e4556114d907ec157"
+    },
+    {
+      "path": "fixtures/gold.heldout.json",
+      "bytes": 5198,
+      "sha256": "eda1efb16d6e04f9dcce9b1e073399778d3c00654406375271628fbc9bb27ba1"
+    },
+    {
+      "path": "fixtures/manifest.json",
+      "bytes": 580,
+      "sha256": "dc6e3002ccd2c9fd2cd7a827282f119393995fe7139ee78faa14f32c5c5a8de4"
+    },
+    {
+      "path": "fixtures/tasks.development.json",
+      "bytes": 2922,
+      "sha256": "87c582d2e27ef51b71733f8b61a56963d8d1258d684c416e314f875026109db9"
+    },
+    {
+      "path": "fixtures/tasks.heldout.json",
+      "bytes": 2920,
+      "sha256": "4f4da253eb02fbae9975028fe49e398c354c78a5fcc3b0b12bcab37054ac1d34"
+    },
+    {
+      "path": "rag_quality/__init__.py",
+      "bytes": 99,
+      "sha256": "66eb2e5140332a8b62054190183dfb2e83efc7603b60aedd98dbf272fb1ca509"
+    },
+    {
+      "path": "rag_quality/baseline.py",
+      "bytes": 2682,
+      "sha256": "55466bd164095eb1e9bdd888943403fdc6207b56c42ba4fc307dd5940be9df57"
+    },
+    {
+      "path": "rag_quality/cli.py",
+      "bytes": 6599,
+      "sha256": "1c17ba562a5d99b143bc00524b9d5b378d2e15f0ab2e3cd020303d4832a993ec"
+    },
+    {
+      "path": "rag_quality/data.py",
+      "bytes": 9414,
+      "sha256": "e36643141e0eb2f008fc17a6e58220f0113aa187cbf837bbf97509c2daed1c20"
+    },
+    {
+      "path": "rag_quality/evaluator.py",
+      "bytes": 11725,
+      "sha256": "204e2dbb22354236b8da0f268821ed2c1d8a8ff77082d795284a1404313d2dee"
+    },
+    {
+      "path": "tests/test_cli_contract.py",
+      "bytes": 6356,
+      "sha256": "cc7731dff9c4525cf2fd69ac8470ca91a4de7996b6332ea06eab1a6415b15959"
+    },
+    {
+      "path": "tests/test_quality.py",
+      "bytes": 13870,
+      "sha256": "da167763f382218b7a67780563721df1f0b334056fd62a594bca462518ddf394"
+    }
+  ]
+}

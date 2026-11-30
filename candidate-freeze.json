@@ -1,0 +1,16 @@
+{
+  "schema": "synthetic-candidate-freeze/1",
+  "candidateVersion": "lexical-extractive-fixture/2",
+  "sourcePins": {
+    "rag_quality/baseline.py": "55466bd164095eb1e9bdd888943403fdc6207b56c42ba4fc307dd5940be9df57",
+    "rag_quality/data.py": "e36643141e0eb2f008fc17a6e58220f0113aa187cbf837bbf97509c2daed1c20",
+    "rag_quality/evaluator.py": "204e2dbb22354236b8da0f268821ed2c1d8a8ff77082d795284a1404313d2dee",
+    "rag_quality/cli.py": "1c17ba562a5d99b143bc00524b9d5b378d2e15f0ab2e3cd020303d4832a993ec"
+  },
+  "suiteManifestSha256": "dc6e3002ccd2c9fd2cd7a827282f119393995fe7139ee78faa14f32c5c5a8de4",
+  "thresholds": {
+    "meanNdcgAtK": 0.8,
+    "meanSelectedPrecision": 0.8
+  },
+  "heldoutPolicy": "Version2 frozen before first new heldout execution. V1 retained as consumed regression archive. V2 heldout entities/facts differ from development and v1 heldout. No judgments go to candidate. Author-visible fixtures are not claimed an independent blind study; later edits require new version/fresh holdout."
+}

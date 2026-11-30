@@ -1,0 +1,8 @@
+Synthetic Retrieval Quality Evaluator
+Project attribution: TheOutlandsDev
+
+Original OUTLANDS Project RAG evaluator, standard-library reference baseline,
+authored fictional fixtures and expected answers, tests, and methods.
+
+This notice is informational and does not modify the Apache License, Version 2.0.
+Third-party tools and dependencies retain their respective terms. See LICENSING.md.

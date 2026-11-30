@@ -1,0 +1,11 @@
+{
+  "schema": "synthetic-rag-suite-manifest/1",
+  "suiteVersion": "synthetic-rag-quality/2",
+  "files": {
+    "corpus.json": "c446686ae71ff2a35547b483d1ef85c7d0a362b479ad16c7f7a23019195d2e89",
+    "tasks.development.json": "87c582d2e27ef51b71733f8b61a56963d8d1258d684c416e314f875026109db9",
+    "gold.development.json": "69d6e011ae9250b0d4369c854c2a7cfdebfe1d0f52e74f1e4556114d907ec157",
+    "tasks.heldout.json": "4f4da253eb02fbae9975028fe49e398c354c78a5fcc3b0b12bcab37054ac1d34",
+    "gold.heldout.json": "eda1efb16d6e04f9dcce9b1e073399778d3c00654406375271628fbc9bb27ba1"
+  }
+}

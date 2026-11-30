@@ -1,0 +1,33 @@
+{
+  "synthetic_fixture": true,
+  "author_visible_fixture_set": true,
+  "corpus_documents": 26,
+  "model_calls": 0,
+  "production_ready": false,
+  "development": {
+    "cases": 8,
+    "correct_cases": 8,
+    "correct_complete_answers": 4,
+    "required_abstentions_satisfied": 4,
+    "hard_gates": {
+      "fixtureScopeIsolation": true,
+      "correctness": true
+    },
+    "mean_ndcg_at_k": 1.0,
+    "mean_selected_precision": 1.0,
+    "source_quality_floor_passed": true
+  },
+  "heldout": {
+    "cases": 8,
+    "correct_cases": 8,
+    "correct_complete_answers": 4,
+    "required_abstentions_satisfied": 4,
+    "hard_gates": {
+      "fixtureScopeIsolation": true,
+      "correctness": true
+    },
+    "mean_ndcg_at_k": 1.0,
+    "mean_selected_precision": 1.0,
+    "source_quality_floor_passed": true
+  }
+}

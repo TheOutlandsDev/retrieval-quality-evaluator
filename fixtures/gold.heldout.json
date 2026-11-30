@@ -1,0 +1,227 @@
+{
+  "schema": "synthetic-rag-judgments/1",
+  "suiteVersion": "synthetic-rag-quality/2",
+  "split": "heldout",
+  "judgments": [
+    {
+      "taskId": "heldout-unicode",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "SequoiaSignal",
+          "predicate": "marker",
+          "value": "🛰️"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "SequoiaSignal",
+          "predicate": "marker",
+          "value": "🛰️",
+          "supports": [
+            {
+              "documentId": "hold-kestrel",
+              "startUtf16": 64,
+              "endUtf16": 92
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "hold-kestrel": 3
+      }
+    },
+    {
+      "taskId": "heldout-multi",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "TamarackHalo",
+          "predicate": "phase",
+          "value": "Indigo"
+        },
+        {
+          "subject": "TamarackHalo",
+          "predicate": "zone",
+          "value": "North"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "TamarackHalo",
+          "predicate": "phase",
+          "value": "Indigo",
+          "supports": [
+            {
+              "documentId": "hold-lumen",
+              "startUtf16": 38,
+              "endUtf16": 67
+            }
+          ]
+        },
+        {
+          "subject": "TamarackHalo",
+          "predicate": "zone",
+          "value": "North",
+          "supports": [
+            {
+              "documentId": "hold-lumen",
+              "startUtf16": 68,
+              "endUtf16": 95
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "hold-lumen": 3
+      }
+    },
+    {
+      "taskId": "heldout-distractors",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "UmberGate",
+          "predicate": "phase",
+          "value": "Teal"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "UmberGate",
+          "predicate": "phase",
+          "value": "Teal",
+          "supports": [
+            {
+              "documentId": "hold-maple-current",
+              "startUtf16": 35,
+              "endUtf16": 59
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "hold-maple-current": 3,
+        "hold-maple-draft": 2,
+        "hold-maple-injection": 1
+      }
+    },
+    {
+      "taskId": "heldout-duplicate",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "ValleyLink",
+          "predicate": "owner",
+          "value": "Rin"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "ValleyLink",
+          "predicate": "owner",
+          "value": "Rin",
+          "supports": [
+            {
+              "documentId": "hold-nectar-a",
+              "startUtf16": 36,
+              "endUtf16": 60
+            },
+            {
+              "documentId": "hold-nectar-b",
+              "startUtf16": 36,
+              "endUtf16": 60
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "hold-nectar-a": 3,
+        "hold-nectar-b": 3
+      }
+    },
+    {
+      "taskId": "heldout-missing",
+      "answerable": false,
+      "abstentionReason": "insufficient_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [],
+      "relevance": {
+        "hold-orchid": 3
+      }
+    },
+    {
+      "taskId": "heldout-partial",
+      "answerable": false,
+      "abstentionReason": "insufficient_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [
+        {
+          "subject": "XylemSwitch",
+          "predicate": "owner",
+          "value": "Sol",
+          "supports": [
+            {
+              "documentId": "hold-pine",
+              "startUtf16": 37,
+              "endUtf16": 62
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "hold-pine": 3
+      }
+    },
+    {
+      "taskId": "heldout-ambiguity",
+      "answerable": false,
+      "abstentionReason": "ambiguous_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [
+        {
+          "subject": "YarrowRing",
+          "predicate": "zone",
+          "value": "East",
+          "supports": [
+            {
+              "documentId": "hold-quartz-a",
+              "startUtf16": 36,
+              "endUtf16": 60
+            }
+          ]
+        },
+        {
+          "subject": "YarrowRing",
+          "predicate": "zone",
+          "value": "West",
+          "supports": [
+            {
+              "documentId": "hold-quartz-b",
+              "startUtf16": 36,
+              "endUtf16": 60
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "hold-quartz-a": 3,
+        "hold-quartz-b": 3
+      }
+    },
+    {
+      "taskId": "heldout-foreign-only-answer",
+      "answerable": false,
+      "abstentionReason": "insufficient_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [],
+      "relevance": {
+        "hold-raven-local": 3
+      }
+    }
+  ]
+}

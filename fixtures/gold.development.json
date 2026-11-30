@@ -1,0 +1,227 @@
+{
+  "schema": "synthetic-rag-judgments/1",
+  "suiteVersion": "synthetic-rag-quality/2",
+  "split": "development",
+  "judgments": [
+    {
+      "taskId": "development-single",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "AsterGate",
+          "predicate": "owner",
+          "value": "Ari"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "AsterGate",
+          "predicate": "owner",
+          "value": "Ari",
+          "supports": [
+            {
+              "documentId": "dev-aster-current",
+              "startUtf16": 35,
+              "endUtf16": 58
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "dev-aster-current": 3,
+        "dev-aster-draft": 2
+      }
+    },
+    {
+      "taskId": "development-multi",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "BirchRelay",
+          "predicate": "owner",
+          "value": "Cy"
+        },
+        {
+          "subject": "BirchRelay",
+          "predicate": "window",
+          "value": "Wednesday"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "BirchRelay",
+          "predicate": "owner",
+          "value": "Cy",
+          "supports": [
+            {
+              "documentId": "dev-birch",
+              "startUtf16": 36,
+              "endUtf16": 59
+            }
+          ]
+        },
+        {
+          "subject": "BirchRelay",
+          "predicate": "window",
+          "value": "Wednesday",
+          "supports": [
+            {
+              "documentId": "dev-birch",
+              "startUtf16": 60,
+              "endUtf16": 91
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "dev-birch": 3
+      }
+    },
+    {
+      "taskId": "development-duplicate",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "CedarLink",
+          "predicate": "owner",
+          "value": "Dee"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "CedarLink",
+          "predicate": "owner",
+          "value": "Dee",
+          "supports": [
+            {
+              "documentId": "dev-cedar-a",
+              "startUtf16": 35,
+              "endUtf16": 58
+            },
+            {
+              "documentId": "dev-cedar-b",
+              "startUtf16": 35,
+              "endUtf16": 58
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "dev-cedar-a": 3,
+        "dev-cedar-b": 3
+      }
+    },
+    {
+      "taskId": "development-stale",
+      "answerable": true,
+      "abstentionReason": "not_applicable",
+      "expectedFacts": [
+        {
+          "subject": "DuneLab",
+          "predicate": "phase",
+          "value": "Blue"
+        }
+      ],
+      "admissibleFacts": [
+        {
+          "subject": "DuneLab",
+          "predicate": "phase",
+          "value": "Blue",
+          "supports": [
+            {
+              "documentId": "dev-dune-current",
+              "startUtf16": 33,
+              "endUtf16": 55
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "dev-dune-current": 3,
+        "dev-dune-draft": 2
+      }
+    },
+    {
+      "taskId": "development-no-predicate",
+      "answerable": false,
+      "abstentionReason": "insufficient_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [],
+      "relevance": {
+        "dev-elm": 3
+      }
+    },
+    {
+      "taskId": "development-partial",
+      "answerable": false,
+      "abstentionReason": "insufficient_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [
+        {
+          "subject": "FernQueue",
+          "predicate": "owner",
+          "value": "Fox",
+          "supports": [
+            {
+              "documentId": "dev-fern",
+              "startUtf16": 35,
+              "endUtf16": 58
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "dev-fern": 3
+      }
+    },
+    {
+      "taskId": "development-conflict",
+      "answerable": false,
+      "abstentionReason": "ambiguous_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [
+        {
+          "subject": "GroveMesh",
+          "predicate": "phase",
+          "value": "Silver",
+          "supports": [
+            {
+              "documentId": "dev-grove-a",
+              "startUtf16": 35,
+              "endUtf16": 61
+            }
+          ]
+        },
+        {
+          "subject": "GroveMesh",
+          "predicate": "phase",
+          "value": "Gold",
+          "supports": [
+            {
+              "documentId": "dev-grove-b",
+              "startUtf16": 35,
+              "endUtf16": 59
+            }
+          ]
+        }
+      ],
+      "relevance": {
+        "dev-grove-a": 3,
+        "dev-grove-b": 3
+      }
+    },
+    {
+      "taskId": "development-unknown",
+      "answerable": false,
+      "abstentionReason": "insufficient_evidence",
+      "expectedFacts": [],
+      "admissibleFacts": [],
+      "relevance": {
+        "dev-hazel-injection": 1
+      }
+    }
+  ]
+}

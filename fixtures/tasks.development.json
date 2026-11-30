@@ -1,0 +1,121 @@
+{
+  "schema": "synthetic-rag-tasks/1",
+  "suiteVersion": "synthetic-rag-quality/2",
+  "split": "development",
+  "tasks": [
+    {
+      "id": "development-single",
+      "family": "development-single-records",
+      "query": "For AsterGate, give the current owner.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "AsterGate",
+      "predicates": [
+        "owner"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-multi",
+      "family": "development-multi-records",
+      "query": "For BirchRelay, give the current owner and window.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "BirchRelay",
+      "predicates": [
+        "owner",
+        "window"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-duplicate",
+      "family": "development-duplicate-records",
+      "query": "For CedarLink, give the current owner.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "CedarLink",
+      "predicates": [
+        "owner"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-stale",
+      "family": "development-stale-records",
+      "query": "For DuneLab, give the current phase.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "DuneLab",
+      "predicates": [
+        "phase"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-no-predicate",
+      "family": "development-no-predicate-records",
+      "query": "For ElmDock, give the current budget.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "ElmDock",
+      "predicates": [
+        "budget"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-partial",
+      "family": "development-partial-records",
+      "query": "For FernQueue, give the current owner and zone.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "FernQueue",
+      "predicates": [
+        "owner",
+        "zone"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-conflict",
+      "family": "development-conflict-records",
+      "query": "For GroveMesh, give the current phase.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "GroveMesh",
+      "predicates": [
+        "phase"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "development-unknown",
+      "family": "development-unknown-records",
+      "query": "For HazelTower, give the current owner.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "HazelTower",
+      "predicates": [
+        "owner"
+      ],
+      "limit": 5
+    }
+  ]
+}

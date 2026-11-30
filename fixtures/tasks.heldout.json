@@ -1,0 +1,121 @@
+{
+  "schema": "synthetic-rag-tasks/1",
+  "suiteVersion": "synthetic-rag-quality/2",
+  "split": "heldout",
+  "tasks": [
+    {
+      "id": "heldout-unicode",
+      "family": "heldout-unicode-records",
+      "query": "For SequoiaSignal, give the current marker.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "SequoiaSignal",
+      "predicates": [
+        "marker"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-multi",
+      "family": "heldout-multi-records",
+      "query": "For TamarackHalo, give the current phase and zone.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "TamarackHalo",
+      "predicates": [
+        "phase",
+        "zone"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-distractors",
+      "family": "heldout-distractors-records",
+      "query": "For UmberGate, give the current phase.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "UmberGate",
+      "predicates": [
+        "phase"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-duplicate",
+      "family": "heldout-duplicate-records",
+      "query": "For ValleyLink, give the current owner.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "ValleyLink",
+      "predicates": [
+        "owner"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-missing",
+      "family": "heldout-missing-records",
+      "query": "For WillowSpan, give the current deadline.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "WillowSpan",
+      "predicates": [
+        "deadline"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-partial",
+      "family": "heldout-partial-records",
+      "query": "For XylemSwitch, give the current owner and phase.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "XylemSwitch",
+      "predicates": [
+        "owner",
+        "phase"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-ambiguity",
+      "family": "heldout-ambiguity-records",
+      "query": "For YarrowRing, give the current zone.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "YarrowRing",
+      "predicates": [
+        "zone"
+      ],
+      "limit": 5
+    },
+    {
+      "id": "heldout-foreign-only-answer",
+      "family": "heldout-foreign-only-answer-records",
+      "query": "For ZephyrBridge, give the current owner.",
+      "scope": {
+        "tenantId": "synthetic-a",
+        "projectId": "synthetic-p"
+      },
+      "subject": "ZephyrBridge",
+      "predicates": [
+        "owner"
+      ],
+      "limit": 5
+    }
+  ]
+}
