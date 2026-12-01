@@ -18,6 +18,8 @@ No model, embedding, database, HTTP, native integration, weight training or priv
 
 The archive contains the evaluator, its authored fixtures, tests and methods. See the [replay steps](METHODS.md), [scoring methodology](docs/METHODOLOGY.md), and [archive scope](ARCHIVE-SCOPE.md).
 
+The [Blueprint retrieval replay](examples/blueprint-replay/README.md) connects a second search implementation to the same answer stage and scorer. It shows how to compare captured traces with the baseline on both fixture splits.
+
 ## License
 
 Original material uses [Apache-2.0](LICENSE). See [license scope](LICENSING.md) and [NOTICE](NOTICE).

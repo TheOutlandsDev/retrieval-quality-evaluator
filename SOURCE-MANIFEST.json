@@ -46,8 +46,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1501,
-      "sha256": "e35cb358819f081e981f620e79887e1a0c442d1eea92524adbf39f421bda4c6f"
+      "bytes": 1731,
+      "sha256": "88a22000a9b68275dbd2966aa00c788cd93f09c1a330619b2f02a8f74f675d62"
     },
     {
       "path": "build_fixtures.py",
@@ -73,6 +73,16 @@
       "path": "examples.py",
       "bytes": 2710,
       "sha256": "ae295831f2100f9d0a7008e29b14d6ba15d530507220873a42563e4e283c0d21"
+    },
+    {
+      "path": "examples/blueprint-replay/README.md",
+      "bytes": 3412,
+      "sha256": "5c2f166ab4d46615434e2f33fb0b17f7df1c0bd729a77ce4afb4fe7168589229"
+    },
+    {
+      "path": "examples/blueprint-replay/capture.py",
+      "bytes": 4543,
+      "sha256": "fbcd06b3217adc23f92e582f108e92ce82a737ed59f92d8158a46d746fd195cb"
     },
     {
       "path": "fixtures/corpus.json",
